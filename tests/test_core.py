@@ -1,4 +1,4 @@
-from capshield import RedactionPolicy, redact
+from structveil import RedactionPolicy, redact
 
 
 def test_redacts_keys_and_exact_paths_without_mutating_input() -> None:
